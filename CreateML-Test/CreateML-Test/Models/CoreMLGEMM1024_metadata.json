@@ -1,0 +1,7 @@
+{
+  "model": "/Users/antonhristov/Documents/Swift/CreateML-Test/CreateML-Test/Models/CoreMLGEMM1024.mlpackage",
+  "m": 1024,
+  "k": 1024,
+  "n": 1024,
+  "ops_per_inference": 2147483648
+}

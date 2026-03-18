@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/Volumes/SSD/PicoYOLO-v1/checkpoints/finetune_320_best_model.pth.tar",
+  "output": "/Users/antonhristov/Documents/Swift/CreateML-Test/CreateML-Test/Models/PicoYOLO320.mlpackage",
+  "num_classes": 80,
+  "image_size": 320,
+  "missing_keys": 0,
+  "unexpected_keys": 0
+}
